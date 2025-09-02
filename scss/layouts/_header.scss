@@ -1,6 +1,10 @@
 header{
-    background-color: $general-color;
+    background-color: #00000087;
     padding: 0px 50px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 999;
     .navbar-nav{
         .nav-item{
           .nav-link{

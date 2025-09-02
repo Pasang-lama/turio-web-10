@@ -30,9 +30,26 @@ body {
   color: #666666;
 }
 
+.custom-btn {
+  background-color: #54A15D;
+  border: 1px solid #54A15D;
+  padding: 10px 30px;
+  color: white;
+  font-weight: 600;
+  transition: 0.4s;
+}
+.custom-btn:hover {
+  color: #54A15D;
+  background-color: transparent;
+}
+
 header {
-  background-color: #2D373C;
+  background-color: rgba(0, 0, 0, 0.5294117647);
   padding: 0px 50px;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 999;
 }
 header .navbar-nav .nav-item .nav-link {
   color: white;
@@ -69,4 +86,92 @@ header .right-content button {
 }
 header .right-content button:hover {
   background-color: #54A15D;
+}
+
+.banner-section {
+  position: relative;
+}
+.banner-section .banner-slider .slide-items {
+  position: relative;
+  height: 90vh;
+  background-color: #2D373C;
+}
+.banner-section .banner-slider .slide-items img {
+  opacity: 0.5;
+}
+.banner-section .banner-slider .slide-items .content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+  width: 70%;
+}
+.banner-section .banner-slider .slide-items .content span {
+  font-size: 20px;
+  font-weight: 500;
+  display: inline-block;
+}
+.banner-section .banner-slider .slide-items .content h2 {
+  font-family: "Barlow", sans-serif;
+  font-size: 70px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 25px;
+}
+.banner-section .banner-slider .slide-items .content p {
+  font-size: 16px;
+  font-weight: 400;
+  color: #fff;
+  margin-bottom: 45px;
+}
+.banner-section .animated-plane {
+  height: 100px;
+  width: -moz-fit-content;
+  width: fit-content;
+  position: absolute;
+  top: 25%;
+  left: 5%;
+  z-index: 99;
+  animation: fly 5s linear infinite;
+}
+.banner-section .social-media {
+  position: absolute;
+  top: 50%;
+  left: 50px;
+  transform: translateY(-50%);
+  z-index: 99;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 90px;
+}
+.banner-section .social-media li {
+  transform: rotate(-90deg);
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+.banner-section .social-media li::before {
+  content: "";
+  height: 15px;
+  width: 15px;
+  border-radius: 50%;
+  border: 3px dotted white;
+}
+
+@keyframes fly {
+  0% {
+    transform: translateX(0) scale(0.5);
+    opacity: 0;
+  }
+  50% {
+    transform: translateX(50%) scale(0.8);
+    opacity: 0.8;
+  }
+  100% {
+    transform: translateX(100%) scale(0.5);
+    opacity: 0;
+  }
 }/*# sourceMappingURL=style.css.map */

@@ -1,0 +1,98 @@
+.banner-section {
+    position: relative;
+
+    .banner-slider {
+        .slide-items {
+            position: relative;
+            height: 90vh;
+            background-color: $general-color;
+
+            img {
+                opacity: 0.5;
+            }
+
+            .content {
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                color: white;
+                text-align: center;
+                width: 70%;
+
+                span {
+                    font-size: 20px;
+                    font-weight: 500;
+                    display: inline-block;
+                }
+
+                h2 {
+                    font-family: $heading-font;
+                    font-size: 70px;
+                    font-weight: 700;
+                    color: #fff;
+                    margin-bottom: 25px;
+                }
+
+                p {
+                    font-size: 16px;
+                    font-weight: 400;
+                    color: #fff;
+                    margin-bottom: 45px;
+                }
+            }
+        }
+    }
+
+    .animated-plane {
+        height: 100px;
+        width: fit-content;
+        position: absolute;
+        top: 25%;
+        left: 5%;
+        z-index: 99;
+        animation: fly 5s linear infinite;
+    }
+    .social-media{
+        position: absolute;
+        top: 50%;
+        left: 50px;
+        transform: translateY(-50%);
+        z-index: 99;
+        color: white;
+        display: flex;
+        flex-direction: column;
+        gap: 90px;
+        li{
+            transform: rotate(-90deg);
+            display: flex;
+            gap: 5px;
+            align-items: center;
+            &::before{
+                content: "";
+                height: 15px;
+                width: 15px;
+                border-radius: 50%;
+                border: 3px dotted white;
+               
+            }
+        }
+    }
+}
+
+@keyframes fly {
+    0% {
+        transform: translateX(0) scale(0.5);
+        opacity: 0;
+    }
+
+    50% {
+        transform: translateX(50%) scale(0.8);
+        opacity: 0.8;
+    }
+
+    100% {
+        transform: translateX(100%) scale(0.5);
+        opacity: 0;
+    }
+}
